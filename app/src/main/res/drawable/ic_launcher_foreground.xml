@@ -1,10 +1,51 @@
+<!-- The ForeverWear glasses in Blood Orange, from brand/12-foreverwear in ForeverHub. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path
-        android:pathData="M29,54a10,10 0,1 0,20 0a10,10 0,1 0,-20 0M59,54a10,10 0,1 0,20 0a10,10 0,1 0,-20 0M49,52q5,-4 10,0"
-        android:strokeWidth="4"
-        android:strokeColor="#4FC3F7" />
+    <group
+        android:scaleX="0.2627"
+        android:scaleY="0.2627"
+        android:translateX="54"
+        android:translateY="54">
+        <path
+            android:pathData="M-9.841 -42.919A4.8 4.8 0 0 1 -9.207 -35.514L-14.056 -30.806A4.8 4.8 0 0 1 -19.977 -30.201A35.8 35.8 0 1 0 -19.977 30.201A4.8 4.8 0 0 1 -14.056 30.806L-9.207 35.514A4.8 4.8 0 0 1 -9.841 42.919A52 52 0 0 1 -89.717 -12.328A3.5 3.5 0 0 0 -92.150 -16.522L-109.859 -21.615A6 6 0 0 1 -106.957 -33.251L-85.219 -28.649A3.5 3.5 0 0 0 -81.638 -30.051A52 52 0 0 1 -9.841 -42.919Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="-114.2"
+                    android:startY="0"
+                    android:endX="114.2"
+                    android:endY="0">
+                    <item android:offset="0" android:color="#FFFFA82E" />
+                    <item android:offset="0.42" android:color="#FFEE5A29" />
+                    <item android:offset="0.66" android:color="#FFE22426" />
+                    <item android:offset="0.8" android:color="#FFE01B24" />
+                    <item android:offset="0.9" android:color="#FFE63E28" />
+                    <item android:offset="1" android:color="#FFF47A30" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:fillType="evenOdd"
+            android:pathData="M-20.000 -11.617A8 8 0 0 1 -17.573 -17.356L2.977 -37.308A52 52 0 0 1 81.638 -30.051A3.5 3.5 0 0 0 85.219 -28.649L106.957 -33.251A6 6 0 0 1 109.859 -21.615L92.150 -16.522A3.5 3.5 0 0 0 89.717 -12.328A52 52 0 0 1 2.977 37.308L-17.573 17.356A8 8 0 0 1 -20.000 11.617ZM3.4 0A35.8 35.8 0 1 0 75.000 0.000A35.8 35.8 0 1 0 3.400 0.000Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="-114.2"
+                    android:startY="0"
+                    android:endX="114.2"
+                    android:endY="0">
+                    <item android:offset="0" android:color="#FFFFA82E" />
+                    <item android:offset="0.42" android:color="#FFEE5A29" />
+                    <item android:offset="0.66" android:color="#FFE22426" />
+                    <item android:offset="0.8" android:color="#FFE01B24" />
+                    <item android:offset="0.9" android:color="#FFE63E28" />
+                    <item android:offset="1" android:color="#FFF47A30" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
 </vector>
